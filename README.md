@@ -260,5 +260,3 @@ In short, **AUGLAG handles the constraints** and **SLSQP finds the precise numbe
 - [Nevergrad documentation](https://facebookresearch.github.io/nevergrad/)
 - [glmnet documentation](https://glmnet.stanford.edu/)
 - [NLopt algorithms](https://nlopt.readthedocs.io/en/latest/NLopt_Algorithms/)
-#   M e c h a n i c s - o f - R o b y n - f o r - M M M  
- 
